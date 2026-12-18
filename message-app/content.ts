@@ -1,0 +1,45 @@
+// Edit this file to change what the page says.
+
+export const title = "last station to be vulnerable";
+
+// Each string is one paragraph.
+export const paragraphs = [
+  "My words and where I stand change constantly in these situations, because of two things. First, I get so hurt that I feel like I can't let it slide. Second, after that, I feel bad about hurting you back, because I always remember how she fell asleep on my lap, how safe she was around me, and how she used to pump light into my soul. She was the best thing that happened to me this year, and now she is gone.",
+
+  "I told you all that. I kept mentioning the memories we had, sending the sweet things we said to each other in the chat, the pics, and the moments we had. How she smiled and how she laughed, how warm she was to me. How she held my hands and touched my beard, how she felt safe in my arms, how her skin felt, how she kissed me on the cheek to make me listen to her. How she played in the snow, how funny she sounded bullying me, how sweet she looked dancing while eating delicious food, and the weird voices she made after drinking. How I loved ragebaiting her. How cute that eyebrow move she got from her mother looked.",
+
+  "She told me she couldn't live without me, and I said the same. I kept believing I couldn't live without her. I kept telling her how her eyes healed my whole week, how she motivated me to go further, how her presence kept me sane, how she made me feel alive after a very long time of living like a robot. I was so grateful for every moment I spent with her, texting or walking or looking at the sky at night or getting lost at the mall or in the city.",
+
+  "I was so charmed looking at her hair flying and the light reflecting in her eyes and on her face. I told her her hair looked cinematic, and thinking about it again, it really did look like she came out of a movie. How her face blushed when I flirted with her, how she stuttered after I said something freaky. How she kept telling me everything was gonna be alright, how she held my hand with both of hers, how she touched my head after I took off the helmet to fix my hair. How I pulled her closer when a verse from a song I meant to dedicate to her came up, and how she clutched my hand to do the same.",
+
+  "I know it's getting boring how often I keep mentioning these memories, but here is the thing: I don't have many of those. I barely have memories of people who left my life, because I never thought looking back at the past was worth it, and I never had this many people get to know me this well. I look attached here, but I'm quite the opposite with everything and everyone else.",
+
+  "These memories reminded me of the warmth of her presence. I have a struggling future ahead of me, building myself and my career, and I said many times it felt so dark and exhausting. These memories of her gave me a reason to smile at least once a day. They reminded me it won't always be like this, and that a man can, for a while, have something or someone to belong to, even if it's just painful memories. That's why I couldn't handle seeing you spit on them or tarnish them like that.",
+
+  "When I cried in those voice notes, part of me was hoping. A stupid part of me wished you would say: I love you too. I love you enough to talk about what happened. I love you enough to remember you, and to remember it has always been safe here to talk about anything. I love you enough not to leave you to your imagination. I love you enough to give you a normal conversation and a proper explanation. I love you enough not to hate you for our mutual sin, and I love you enough not to throw all the blame on you and share the pain between us for the last time like we did when you hugged me in the backseat.",
+
+  "I hoped things would go like that. I hoped we would have a normal talk without you freaking out and acting the way you did. I hoped you'd remember what we had when I reminded you of all these memories, instead of pissing on them and acting like they never existed. You tarnished them, and you wanted to tarnish all these beautiful memories by letting me believe you cheated on me. and ignore my feelings and treating the situation like you were the only one envolved in it and not atleast include me in it or consider my tears at that time.",
+
+  "I wish you had shown me the chat when I asked you to. I wish you hadn't touched these memories. I wish you had given me answers earlier. I wish you had never screwed up how I see you, because the way I saw her was the only thing I was willing to hold on to. It was the only thing that proved I can love, I can open up, i can trust, i can think in another things other than hidden possibilities, and I can be happy and forget about all this stress for once.",
+
+  "I wasn't unstable. I was holding on to something you did your best to destroy, and it backfired. I ended up typing these words because, as I said, I couldn't explain the feeling that hit me all of a sudden. this void that was created out of your constant interupting and disrespect and ignorance. that hole on my chest created by treating me like a switch by hating me based on the half conversations we had. wasn't hate wasn't anger wasn't revange. it was like losing something you wanted to protect and now you have no idea why are you still protecting someone who isn't there anymore. someone who you wanted to show how hurt and how vulnerable and how you are still here for them and yet they stepped on you like a complete nobody. i had to say what i said at the end because there was no point taking the full blame or holding back anymore.",
+
+  "That's the reason I had to treat you like a complete stranger and stop considering anything that might trigger you or put you through hard times. Before, I was trying to protect her. I wanted to take all the blame. I wanted her to forget. I wanted her to be happy. I wanted her to remember me as someone who truly loved her, but who had his mistakes and wasn't able to control what happened. i still don't deny my wrongs. i'll still regret them and consider them.",
+
+  "i shouldn't have started at the taxi that night, We should've just listen to pnd or chase atlantic, I should've just hold to her as tight as possible, I should've used that time on the road to know her more, I should've just control myself and remember my old mistakes and consider the consquances of what we were about to do, I should've remembered all the times i prayed to god to help me be there for here and have her forever. It's still a mutual mistake and i made sure you knew that by the time you are seeing this already.",
+
+  "i shouldn't have started at the taxi that night, We should've just listen to pnd or chase atlantic, I should've just hold to her as tight as possible, I should've used that time on the road to know her more, I should've just control myself and remember my old mistakes and consider the consquances of what we were about to do, I should've remembered all the times i prayed to god to help me be there for here and have her forever. It's still a mutual mistake and i made sure you knew that by the time you are seeing this already. i wanted to take the blame i wanted to absorb all that pain away from her, but you treating me that way took away from me every kind of feeling and killed my sweet baby who i was willing to die for her.",
+
+  "it won't be the same, i used to wish for us to fix things and move on, then lost hope on that and wished atleast for a final normal convo, now i can't view you as the same person anymore, you disgrased our memories the most valuble thing i had in my head this last month, you took her from me, you took everything i built for her whether it's emotions or empathy or new prespective for life itself, i feel numb i have no idea what is this, for the first time i wished it was pain or anger atleast those im familiar with, but this is unberable and unlogical, all i wish for now is to forget about that ending and restore these memories that i used to look for everytime it felt darker than it should, i wish i can think about her without thinking that you cheated or lied or took me for granted or overlooked me to feel better or belittle me and my feelings to her to feel stronger or use my vulnerablities against me, and i wish i could get back in time to the time where i stopped her in the middle of the snow and told her she is the best thing that happened to me and she just blushed smiled and hugged me as we taking the stares down",
+
+  "i hope you're happy of my current mental state and what you took from me and i hope you are happier knowing i wrote this with blurry eyes fighting to hold my tears because i promised i won't cry again"
+];
+
+// Put images in public/photos/ and list their file names here, e.g. "us.jpg".
+// Leave it empty for no photos.
+export const photos: string[] = [];
+
+// Shown above the Read button on the first screen.
+export const introNote = "Sorry if this is longer than it should be. i had to say that before i delete this website";
+
+export const buttonLabel = "Read";
